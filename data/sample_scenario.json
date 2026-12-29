@@ -1,0 +1,114 @@
+{
+  "scenario_name": "Residential Property - Day and Overnight Monitoring",
+  "scenario_date": "2026-12-01",
+  "frames": [
+    {
+      "frame_id": "F001",
+      "timestamp": "2026-12-01T08:00:00+05:30",
+      "description": "White sedan entering the main gate.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 22, "battery_pct": 96}
+    },
+    {
+      "frame_id": "F002",
+      "timestamp": "2026-12-01T08:02:00+05:30",
+      "description": "White sedan parked in the garage.",
+      "telemetry": {"location": "garage", "latitude": 18.5205, "longitude": 73.8568, "altitude_m": 22, "battery_pct": 95}
+    },
+    {
+      "frame_id": "F003",
+      "timestamp": "2026-12-01T10:15:00+05:30",
+      "description": "Gardener walking along the garden path.",
+      "telemetry": {"location": "garden", "latitude": 18.5206, "longitude": 73.8569, "altitude_m": 24, "battery_pct": 89}
+    },
+    {
+      "frame_id": "F004",
+      "timestamp": "2026-12-01T12:00:00+05:30",
+      "description": "Blue Ford F150 truck entering the main gate.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 25, "battery_pct": 82}
+    },
+    {
+      "frame_id": "F005",
+      "timestamp": "2026-12-01T12:02:00+05:30",
+      "description": "Blue Ford F150 truck parked beside the garage.",
+      "telemetry": {"location": "garage", "latitude": 18.5205, "longitude": 73.8568, "altitude_m": 25, "battery_pct": 81}
+    },
+    {
+      "frame_id": "F006",
+      "timestamp": "2026-12-01T14:00:00+05:30",
+      "description": "Blue Ford F150 truck leaving the property through the main gate.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 24, "battery_pct": 72}
+    },
+    {
+      "frame_id": "F007",
+      "timestamp": "2026-12-01T16:00:00+05:30",
+      "description": "Blue Ford F150 truck entering the main gate for a second visit.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 23, "battery_pct": 65}
+    },
+    {
+      "frame_id": "F008",
+      "timestamp": "2026-12-01T16:03:00+05:30",
+      "description": "Blue Ford F150 truck parked in the driveway.",
+      "telemetry": {"location": "driveway", "latitude": 18.5206, "longitude": 73.8569, "altitude_m": 23, "battery_pct": 64}
+    },
+    {
+      "frame_id": "F009",
+      "timestamp": "2026-12-01T19:00:00+05:30",
+      "description": "Person walking along the outer fence near the west side.",
+      "telemetry": {"location": "west_fence", "latitude": 18.5208, "longitude": 73.8570, "altitude_m": 21, "battery_pct": 55}
+    },
+    {
+      "frame_id": "F010",
+      "timestamp": "2026-12-01T20:15:00+05:30",
+      "description": "Person walking inside the restricted equipment yard.",
+      "telemetry": {"location": "restricted_yard", "latitude": 18.5207, "longitude": 73.8571, "altitude_m": 20, "battery_pct": 48}
+    },
+    {
+      "frame_id": "F011",
+      "timestamp": "2026-12-01T23:58:00+05:30",
+      "description": "Main gate is empty; no person or vehicle visible.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 20, "battery_pct": 42}
+    },
+    {
+      "frame_id": "F012",
+      "timestamp": "2026-12-02T00:01:00+05:30",
+      "description": "Person standing near the main gate and looking toward the property.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 20, "battery_pct": 41}
+    },
+    {
+      "frame_id": "F013",
+      "timestamp": "2026-12-02T00:03:00+05:30",
+      "description": "Same person still standing near the main gate.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 20, "battery_pct": 40}
+    },
+    {
+      "frame_id": "F014",
+      "timestamp": "2026-12-02T00:05:00+05:30",
+      "description": "Same person still standing near the main gate without moving away.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 20, "battery_pct": 39}
+    },
+    {
+      "frame_id": "F015",
+      "timestamp": "2026-12-02T00:07:00+05:30",
+      "description": "Person walking away from the main gate toward the road.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 20, "battery_pct": 38}
+    },
+    {
+      "frame_id": "F016",
+      "timestamp": "2026-12-02T01:10:00+05:30",
+      "description": "Dark delivery van entering the main gate after hours.",
+      "telemetry": {"location": "main_gate", "latitude": 18.5204, "longitude": 73.8567, "altitude_m": 19, "battery_pct": 31}
+    },
+    {
+      "frame_id": "F017",
+      "timestamp": "2026-12-02T01:12:00+05:30",
+      "description": "Dark delivery van stopped near the driveway.",
+      "telemetry": {"location": "driveway", "latitude": 18.5206, "longitude": 73.8569, "altitude_m": 19, "battery_pct": 30}
+    },
+    {
+      "frame_id": "F018",
+      "timestamp": "2026-12-02T06:30:00+05:30",
+      "description": "Drone battery level is low while monitoring the garage.",
+      "telemetry": {"location": "garage", "latitude": 18.5205, "longitude": 73.8568, "altitude_m": 18, "battery_pct": 15}
+    }
+  ]
+}

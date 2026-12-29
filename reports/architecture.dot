@@ -1,0 +1,18 @@
+digraph DroneSecurity {
+  graph [rankdir=TB, bgcolor="#0e1726", pad="0.35", nodesep="0.35", ranksep="0.48", fontname="DejaVu Sans", label="DRONE SECURITY ANALYST - SYSTEM ARCHITECTURE", labelloc=t, fontsize=18, fontcolor="#f3f6fa"];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=10, margin="0.18,0.12", color="#34516b", fontcolor="#f3f6fa", fillcolor="#172b40"];
+  edge [color="#82a6be", penwidth=1.4, arrowsize=0.8];
+  input [label="Simulated inputs\nFrame description + timestamp\nGPS / location / altitude / battery", fillcolor="#163d4a", color="#37b7a5"];
+  ingest [label="Scenario validator & ingestion\nSchema checks · ISO timestamps\nSort by event time"];
+  analyze [label="Frame analyzer\nObject type · attributes · activity\nConfidence + evidence text"];
+  context [label="Cross-frame context manager\nRepeated vehicle attributes\nShort-gap person track heuristic", fillcolor="#213b55"];
+  rules [label="Security & safety rule engine\nLoitering · restricted zone\nAfter-hours entry · battery · altitude", fillcolor="#4a3824", color="#d5a24c"];
+  db [label="SQLite index\nFrames · Events · Alerts\nTimestamp / type / location indexes", fillcolor="#193b36", color="#37b7a5"];
+  query [label="Retrieval and summary agent\nSearch by object / time / location\nEvidence-backed responses"];
+  ui [label="Streamlit dashboard\nOverview · Explorer · Logs · Alerts\nAsk the Agent · Architecture", fillcolor="#233752"];
+  input -> ingest -> analyze -> context;
+  context -> rules;
+  context -> db;
+  rules -> db;
+  db -> query -> ui;
+}

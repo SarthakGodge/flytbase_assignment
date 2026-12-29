@@ -1,0 +1,17 @@
+test_empty_frame_does_not_create_false_positive_events (test_agent.AnalyzerTests.test_empty_frame_does_not_create_false_positive_events) ... ok
+test_person_detection_extracts_standing_activity (test_agent.AnalyzerTests.test_person_detection_extracts_standing_activity) ... ok
+test_vehicle_detection_extracts_ford_f150 (test_agent.AnalyzerTests.test_vehicle_detection_extracts_ford_f150) ... ok
+test_after_hours_vehicle_alert_is_raised (test_agent.PipelineTests.test_after_hours_vehicle_alert_is_raised) ... ok
+test_agent_answers_question_from_index (test_agent.PipelineTests.test_agent_answers_question_from_index) ... ok
+test_alerts_include_operator_recommendations (test_agent.PipelineTests.test_alerts_include_operator_recommendations) ... ok
+test_frame_index_can_be_queried_by_time_range (test_agent.PipelineTests.test_frame_index_can_be_queried_by_time_range) ... ok
+test_frame_index_can_be_queried_by_truck (test_agent.PipelineTests.test_frame_index_can_be_queried_by_truck) ... ok
+test_low_battery_alert_is_raised (test_agent.PipelineTests.test_low_battery_alert_is_raised) ... ok
+test_midnight_loitering_alert_is_raised (test_agent.PipelineTests.test_midnight_loitering_alert_is_raised) ... ok
+test_pipeline_indexes_frames_events_and_alerts (test_agent.PipelineTests.test_pipeline_indexes_frames_events_and_alerts) ... ok
+test_telemetry_is_saved_with_frame (test_agent.PipelineTests.test_telemetry_is_saved_with_frame) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.978s
+
+OK
